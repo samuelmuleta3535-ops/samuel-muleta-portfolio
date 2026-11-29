@@ -11,14 +11,15 @@ const projectDetails = [
     technologies: ["PHP", "MySQL", "HTML", "CSS", "JavaScript"],
     githubUrl:
       "https://github.com/samuelmuleta3535-ops/Academic-Staff-Evaluation-System",
+    liveUrl: null,
     documentationUrl: null,
   },
   {
     id: "undergraduate",
     number: "02",
-    technologies: ["PHP", "MySQL", "HTML", "CSS", "JavaScript"],
-    githubUrl:
-      "https://github.com/samuelmuleta3535-ops/UnderGraduate_managmnt",
+    technologies: ["React", "Node.js", "Vite", "Express", "MySQL"],
+    githubUrl: null,
+    liveUrl: "https://upms-eta.vercel.app",
     documentationUrl: null,
   },
   {
@@ -31,6 +32,7 @@ const projectDetails = [
       "Switching",
     ],
     githubUrl: null,
+    liveUrl: null,
     documentationUrl: "/documents/OSTA-intern-documentation.pdf",
   },
 ] as const;
@@ -121,6 +123,35 @@ export default function Projects() {
                     ))}
                   </ul>
                 </div>
+
+                {/* Live Demo Link */}
+                {project.liveUrl && (
+                  <div className="mt-6">
+                    <a
+                      href={project.liveUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={`${t.projects.liveAria}: ${content.title}`}
+                      className="inline-flex w-full items-center justify-center gap-2 rounded-lg border border-blue-700 bg-blue-600 px-4 py-3 text-center text-sm font-semibold text-white shadow-md transition duration-300 hover:-translate-y-0.5 hover:border-blue-800 hover:bg-blue-700 hover:shadow-lg focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-500 dark:border-blue-400 dark:bg-blue-500 dark:text-white dark:hover:border-blue-300 dark:hover:bg-blue-600"
+                    >
+                      <svg
+                        aria-hidden="true"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        strokeWidth="1.8"
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        className="h-5 w-5"
+                      >
+                        <circle cx="12" cy="12" r="9" />
+                        <path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18" />
+                      </svg>
+
+                      {t.projects.liveButton}
+                    </a>
+                  </div>
+                )}
 
                 {/* GitHub Repository Link */}
                 {project.githubUrl && (

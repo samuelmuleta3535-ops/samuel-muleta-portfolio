@@ -93,9 +93,11 @@ experience: {
       description:
         "Explore some of my academic and practical projects, demonstrating my interests and developing skills in software development and computer networking.",
       technologies: "Technologies & Tools",
-      githubButton: "View on GitHub",
+      githubButton: "View on GitHub", 
       documentationButton: "View / Download Documentation",
       githubAria: "View project on GitHub",
+            liveButton: "Live Demo",
+      liveAria: "Open live demo of the project",
       documentationAria: "View or download project documentation",
 
       items: {
@@ -279,6 +281,8 @@ experience: {
       githubButton: "GitHub Irratti Ilaali",
       documentationButton: "Galmee Ilaali / Buufadhu",
       githubAria: "Pirojektii GitHub irratti ilaali",
+            liveButton: "Live Demo",
+      liveAria: "Open live demo of the project",
       documentationAria: "Galmee pirojektii ilaali ykn buufadhu",
 
       items: {
@@ -465,6 +469,8 @@ experience: {
       githubButton: "በGitHub ላይ ይመልከቱ",
       documentationButton: "ሰነዱን ይመልከቱ / ያውርዱ",
       githubAria: "ፕሮጀክቱን በGitHub ላይ ይመልከቱ",
+            liveButton: "Live Demo",
+      liveAria: "Open live demo of the project",
       documentationAria: "የፕሮጀክቱን ሰነድ ይመልከቱ ወይም ያውርዱ",
 
       items: {
