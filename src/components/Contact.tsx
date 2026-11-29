@@ -154,7 +154,7 @@ export default function Contact() {
     {
       name: "telegram",
       label: "Telegram",
-      href: "https://t.me/Samuel",
+      href: "https://t.me/SamuelMuleta",
     },
   ];
 
