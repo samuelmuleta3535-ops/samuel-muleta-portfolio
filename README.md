@@ -75,6 +75,7 @@ Repository: Academic Staff Evaluation System
 A project designed to support the organization and management of undergraduate student projects.
 
 Repository: Undergraduate Project Management System
+Live Demo:  https://upms-eta.vercel.app/
 
 ### 3. Campus Network Design and Implementation
 
