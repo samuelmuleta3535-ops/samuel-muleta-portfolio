@@ -144,7 +144,7 @@ export default function Contact() {
     {
       name: "linkedin",
       label: "LinkedIn",
-      href: "https://www.linkedin.com/in/your-username/",
+      href: "https://www.linkedin.com/in/samuelmuleta/",
     },
     {
       name: "email",
